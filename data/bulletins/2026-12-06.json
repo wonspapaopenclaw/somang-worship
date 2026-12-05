@@ -54,7 +54,7 @@
         {
           "label": "성시교독",
           "number": 116,
-          "reference": "구주 강림(2",
+          "reference": "구주 강림(2)",
           "reading": {
             "lines": [
               {
@@ -126,7 +126,8 @@
             "reference": "사 11:1-10",
             "title": "구주 강림(2)"
           },
-          "participant": "앉아서"
+          "participant": "앉아서",
+          "title": "구주 강림(2)"
         },
         {
           "label": "찬송",
