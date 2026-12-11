@@ -1,7 +1,7 @@
 {
-  "issueDate": "2026-12-06",
-  "bulletinNumber": 2569,
-  "sourcePdf": "https://somang.net/worship/info/jubo/?uid=215980&pageid=1&action=kboard_file_download&kboard-file-download-nonce=627888799b&file=file1",
+  "issueDate": "2026-12-13",
+  "bulletinNumber": 5342026,
+  "sourcePdf": "https://somang.net/worship/info/jubo/?uid=216015&pageid=1&action=kboard_file_download&kboard-file-download-nonce=deec6924c7&file=file1",
   "page": 1,
   "services": [
     {
@@ -13,7 +13,7 @@
         "13:30",
         "15:30"
       ],
-      "leader": "김경진 목사",
+      "leader": "오전 7:30, 9:30, 11:30   |   오후 1:30, 3:30   예배인도 김경진 목사",
       "order": [
         {
           "label": "예배로 부름",
@@ -30,11 +30,11 @@
         {
           "label": "찬송",
           "hymn": {
-            "number": 37,
-            "title": "주 예수 이름 높이어",
-            "image": "assets/hymns/037.jpg",
-            "verifiedTitle": "주 예수 이름 높이어",
-            "verificationStatus": "MATCH"
+            "number": 39,
+            "title": "",
+            "image": "",
+            "verifiedTitle": "",
+            "verificationStatus": "MISSING"
           },
           "participant": "다같이"
         },
@@ -53,89 +53,77 @@
         },
         {
           "label": "성시교독",
-          "number": 116,
-          "reference": "구주 강림(2",
+          "number": 117,
+          "reference": "구주 강림(3",
           "reading": {
             "lines": [
               {
                 "speaker": "leader",
-                "text": "이새의 줄기에서 한 싹이 나며 그 뿌리에서 한 가지가 나서 결실할 것이요"
+                "text": "광야와 메마른 땅이 기뻐하며 사막이 백합화 같이 피어 즐거워하며"
               },
               {
                 "speaker": "congregation",
-                "text": "그의 위에 여호와의 영 곧 지혜와 총명의 영이요 모략과 재능의 영이요"
+                "text": "무성하게 피어 기쁜 노래로 즐거워하며 레바논의 영광과 갈멜과 사론의 아름다움을 얻을 것이라"
               },
               {
                 "speaker": "leader",
-                "text": "지식과 여호와를 경외하는 영이 강림하시리니"
+                "text": "그것들이 여호와의 영광 곧 우리 하나님의 아름다움을 보리로다"
               },
               {
                 "speaker": "congregation",
-                "text": "그가 여호와를 경외함으로 즐거움을 삼을 것이며"
+                "text": "너희는 약한 손을 강하게 하며 떨리는 무릎을 굳게 하며"
               },
               {
                 "speaker": "leader",
-                "text": "그의 눈에 보이는 대로 심판하지 아니하며 그의 귀에 들리는 대로 판단하지 아니하며"
+                "text": "겁내는 자들에게 이르기를 굳세어라, 두려워하지 말라, 보라 너희 하나님이 오사"
               },
               {
                 "speaker": "congregation",
-                "text": "공의로 가난한 자를 심판하여 정직으로 세상의 겸손한 자를 판단할 것이며"
+                "text": "보복하시며 갚아 주실 것이라 하나님이 오사 너희를 구하시리라 하라"
               },
               {
                 "speaker": "leader",
-                "text": "그의 입의 막대기로 세상을 치며 그의 입술의 기운으로 악인을 죽일 것이며"
+                "text": "그 때에 맹인의 눈이 밝을 것이며 못 듣는 사람의 귀가 열릴 것이며"
               },
               {
                 "speaker": "congregation",
-                "text": "공의로 그의 허리띠를 삼으며 성실로 그의 몸의 띠를 삼으리라"
+                "text": "그 때에 저는 자는 사슴 같이 뛸 것이며 말 못하는 자의 혀는 노래하리니"
               },
               {
                 "speaker": "leader",
-                "text": "그 때에 이리가 어린 양과 함께 살며 표범이 어린 염소와 함께 누우며"
+                "text": "이는 광야에서 물이 솟겠고 사막에서 시내가 흐를 것임이라"
               },
               {
                 "speaker": "congregation",
-                "text": "송아지와 어린 사자와 살진 짐승이 함께 있어 어린 아이에게 끌리며"
+                "text": "뜨거운 사막이 변하여 못이 될 것이며 메마른 땅이 변하여 원천이 될 것이며"
               },
               {
                 "speaker": "leader",
-                "text": "암소와 곰이 함께 먹으며 그것들의 새끼가 함께 엎드리며 사자가 소처럼 풀을 먹을 것이며"
+                "text": "승냥이의 눕던 곳에 풀과 갈대와 부들이 날 것이며"
               },
               {
                 "speaker": "congregation",
-                "text": "젖 먹는 아이가 독사의 구멍에서 장난하며 젖 뗀 아이가 독사의 굴에 손을 넣을 것이라"
+                "text": "거기에 대로가 있어 그 길을 거룩한 길이라 일컫는 바 되리니"
               },
               {
-                "speaker": "leader",
-                "text": "내 거룩한 산 모든 곳에서 해 됨도 없고 상함도 없을 것이니"
-              },
-              {
-                "speaker": "congregation",
-                "text": "이는 물이 바다를 덮음 같이 여호와를 아는 지식이 세상에 충만할 것임이니라"
-              },
-              {
-                "speaker": "leader",
-                "text": "그 날에 이새의 뿌리에서 한 싹이 나서 만민의 기치로 설 것이요"
-              },
-              {
-                "speaker": "congregation",
-                "text": "열방이 그에게로 돌아오리니 그가 거한 곳이 영화로우리라"
+                "speaker": "all",
+                "text": "깨끗하지 못한 자는 지나가지 못하겠고 오직 구속함을 입은 자들을 위하여 있게 될 것이라"
               }
             ],
-            "number": 116,
-            "reference": "사 11:1-10",
-            "title": "구주 강림(2)"
+            "number": 117,
+            "reference": "사 35:1-8상",
+            "title": "구주 강림(3)"
           },
           "participant": "앉아서"
         },
         {
           "label": "찬송",
           "hymn": {
-            "number": 104,
-            "title": "곧 오소서 임마누엘",
-            "image": "assets/hymns/104.jpg",
-            "verifiedTitle": "곧 오소서 임마누엘",
-            "verificationStatus": "MATCH"
+            "number": 99,
+            "title": "",
+            "image": "",
+            "verifiedTitle": "",
+            "verificationStatus": "MISSING"
           },
           "participant": "다같이"
         },
@@ -146,56 +134,28 @@
         },
         {
           "label": "성경봉독",
-          "reference": "마태복음 25:7-13",
+          "reference": "누가복음 1:46-48",
           "verses": [
             {
-              "reference": "마태복음 25:7",
-              "book": "마",
-              "chapter": 25,
-              "verse": 7,
-              "content": "이에 그 처녀들이 다 일어나 등을 준비할새"
+              "reference": "누가복음 1:46",
+              "book": "누",
+              "chapter": 1,
+              "verse": 46,
+              "content": "마리아가 이르되 내 영혼이 주를 찬양하며"
             },
             {
-              "reference": "마태복음 25:8",
-              "book": "마",
-              "chapter": 25,
-              "verse": 8,
-              "content": "미련한 자들이 슬기 있는 자들에게 이르되 우리 등불이 꺼져가니 너희 기름을 좀 나눠 달라 하거늘"
+              "reference": "누가복음 1:47",
+              "book": "누",
+              "chapter": 1,
+              "verse": 47,
+              "content": "내 마음이 하나님 내 구주를 기뻐하였음은"
             },
             {
-              "reference": "마태복음 25:9",
-              "book": "마",
-              "chapter": 25,
-              "verse": 9,
-              "content": "슬기 있는 자들이 대답하여 이르되 우리와 너희가 쓰기에 다 부족할까 하노니 차라리 파는 자들에게 가서 너희 쓸 것을 사라 하니"
-            },
-            {
-              "reference": "마태복음 25:10",
-              "book": "마",
-              "chapter": 25,
-              "verse": 10,
-              "content": "그들이 사러 간 사이에 신랑이 오므로 준비하였던 자들은 함께 혼인 잔치에 들어가고 문은 닫힌지라"
-            },
-            {
-              "reference": "마태복음 25:11",
-              "book": "마",
-              "chapter": 25,
-              "verse": 11,
-              "content": "그 후에 남은 처녀들이 와서 이르되 주여 주여 우리에게 열어 주소서"
-            },
-            {
-              "reference": "마태복음 25:12",
-              "book": "마",
-              "chapter": 25,
-              "verse": 12,
-              "content": "대답하여 이르되 진실로 너희에게 이르노니 내가 너희를 알지 못하노라 하였느니라"
-            },
-            {
-              "reference": "마태복음 25:13",
-              "book": "마",
-              "chapter": 25,
-              "verse": 13,
-              "content": "그런즉 깨어 있으라 너희는 그 날과 그 때를 알지 못하느니라"
+              "reference": "누가복음 1:48",
+              "book": "누",
+              "chapter": 1,
+              "verse": 48,
+              "content": "그의 여종의 비천함을 돌보셨음이라 보라 이제 후로는 만세에 나를 복이 있다 일컬으리로다"
             }
           ],
           "participant": "인도자"
@@ -203,18 +163,18 @@
         {
           "label": "찬양",
           "items": [
-            "곧 오소서 임마누엘 - Arr. Elliott Goodwin   베다니",
-            "하늘 높은 곳에서는 영광 - A. Vivaldi   호산나",
-            "일어나, 기뻐하라! - Joseph M. Martin   시온",
-            "기뻐하며 찬양하라 - H. Messiter   할렐루야",
-            "우리는 주의 영광을 보았네 - Douglas Nolan   에벤에셀"
+            "대강절 캐롤 - Zollene Reissner   베다니",
+            "땅에서는 평화 - A. Vivaldi   호산나",
+            "그 어린 주 예수 - Arr. Joseph M. Martin   시온",
+            "내가 산을 향하여 눈을 드니 - Allen Pote   할렐루야",
+            "구유 캐럴 - Victor C. Johnson   에벤에셀"
           ],
           "participant": "찬양대"
         },
         {
           "label": "말씀",
-          "title": "왜 다섯 처녀는 기름을 빌려주지 않았을까",
-          "preacher": "오전 7:30, 9:30, 11:30   오후 1:30, 3:30   예배인도 김경진 목사",
+          "title": "나의 비천함을 돌보셨음이라",
+          "preacher": "오전 7:30, 9:30, 11:30   |   오후 1:30, 3:30   예배인도 김경진 목사",
           "participant": "설교자"
         },
         {
@@ -224,10 +184,10 @@
         {
           "label": "찬송",
           "hymn": {
-            "number": 175,
-            "title": "신랑 되신 예수께서",
-            "image": "assets/hymns/175.jpg",
-            "verifiedTitle": "신랑 되신 예수께서",
+            "number": 301,
+            "title": "",
+            "image": "assets/hymns/301.jpg",
+            "verifiedTitle": "",
             "verificationStatus": "MATCH"
           },
           "participant": "다같이"
@@ -236,9 +196,9 @@
           "label": "헌금",
           "hymn": {
             "number": 630,
-            "title": "진리와 생명 되신 주",
+            "title": "",
             "image": "assets/hymns/630.jpg",
-            "verifiedTitle": "진리와 생명 되신 주",
+            "verifiedTitle": "",
             "verificationStatus": "MATCH"
           },
           "participant": "다같이"
@@ -250,11 +210,11 @@
         {
           "label": "찬송",
           "hymn": {
-            "number": 176,
-            "title": "주 어느 때 다시 오실는지",
-            "image": "assets/hymns/176.jpg",
-            "verifiedTitle": "주 어느 때 다시 오실는지",
-            "verificationStatus": "MATCH"
+            "number": 455,
+            "title": "",
+            "image": "",
+            "verifiedTitle": "",
+            "verificationStatus": "MISSING"
           },
           "note": "끝절은 일어서서",
           "participant": "다같이"
@@ -270,37 +230,37 @@
       ],
       "timeOverrides": {
         "07:30": {
-          "prayer": "이우식",
+          "prayer": "",
           "praise": [
-            "곧 오소서 임마누엘 - Arr. Elliott Goodwin   베다니"
+            "대강절 캐롤 - Zollene Reissner   베다니"
           ]
         },
         "09:30": {
-          "prayer": "김명규 장로",
+          "prayer": "",
           "praise": [
-            "하늘 높은 곳에서는 영광 - A. Vivaldi   호산나"
+            "땅에서는 평화 - A. Vivaldi   호산나"
           ]
         },
         "11:30": {
-          "prayer": "나성한 목사",
+          "prayer": "",
           "praise": [
-            "일어나, 기뻐하라! - Joseph M. Martin   시온"
+            "그 어린 주 예수 - Arr. Joseph M. Martin   시온"
           ]
         },
         "13:30": {
-          "prayer": "김규태 장로",
+          "prayer": "",
           "praise": [
-            "기뻐하며 찬양하라 - H. Messiter   할렐루야"
+            "내가 산을 향하여 눈을 드니 - Allen Pote   할렐루야"
           ]
         },
         "15:30": {
-          "prayer": "박승수 청년플러스 부감",
+          "prayer": "",
           "praise": [
-            "우리는 주의 영광을 보았네 - Douglas Nolan   에벤에셀"
+            "구유 캐럴 - Victor C. Johnson   에벤에셀"
           ]
         }
       }
     }
   ],
-  "nextWeekPrayer": "황성규 · 김문자 · 송근존 장로 · 홍동엽 목사 · 전영진 청년플러스 부감"
+  "nextWeekPrayer": "홍성민 목사 · 이영민 · 김환익 · 박준범 장로 · 백승남 목사"
 }
