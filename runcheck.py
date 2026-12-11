@@ -1,0 +1,1 @@
+import json; d=json.load(open("data/bulletins/2026-12-13.json",encoding="utf-8")); print("bulletinNumber:",d.get("bulletinNumber")); print("issueDate:",d.get("issueDate")); print("services count:",len(d.get("services",[])))

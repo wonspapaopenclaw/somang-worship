@@ -138,7 +138,7 @@ def fix_bible_verses(bulletin_data):
 
 def main():
     log("=== 2026-12-06 주보 데이터 보강 시작 ===")
-    bulletin_path = BULLETINS_DIR / "2026-12-06.json"
+    bulletin_path = BULLETINS_DIR / "2026-12-13.json"
     bulletin_data = load_json(bulletin_path)
 
     bulletin_data = fix_hymns(bulletin_data)

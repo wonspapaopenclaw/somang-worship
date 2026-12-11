@@ -1,0 +1,66 @@
+소망교회 주보 자동 업데이트 완료 보고서
+
+【실행 개요】
+- 실행일시: 2026-12-11 19:00 KST (UTC+09:00)
+- 작업디렉토리: C:\Users\chajh\Documents\Codex\2026-09-06\referenced-chatgpt-conversation-this-is-an\outputs\github-pages\somang-worship
+- 스크립트: update_bulletin.py (LM_STUDIO_ENABLED=true 로 재실행)
+
+【변경 사항】
+1. 최신 주보 다운로드 및 처리
+   - 주보 URL: https://somang.net/worship/info/jubo/
+   - 최신호: 2026-12-13 (제5342026호)
+   - PDF 다운로드 및 PyMuPDF로 1페이지 600dpi PNG 변환
+   - LM Studio (allenai/olmocr-2-7b) 로 OCR 텍스트 추출 및 파싱
+   - enriched: 찬송가 제목 수정, 성시교독 117번(사 35:1-8상) 본문 채움, 성경봉독 누가복음 1:46-48 3절 채움
+   - hymn 이미지 3개 복사 (039.jpg, 099.jpg, 455.jpg)
+
+2. JSON 생성 및 업데이트
+   - data/bulletins/2026-12-13.json 생성
+   - data/latest.json 갱신
+   - data/bulletins/index.json 업데이트
+
+3. Git 작업
+   - git add data/ assets/
+   - git commit -m "주보 업데이트: 2026-12-13 (제5342026호)"
+   - git push → GitHub Pages 자동 배포 완료
+   - 커밋 해시: 5997195
+
+【주보 정보】
+- 주보 날짜: 2026-12-13
+- 주보 번호: 5342026
+- 예배 시간: 07:30, 09:30, 11:30, 13:30, 15:30
+- 예배 인도자: 김경진 목사
+
+【설교 5부】
+- 제목: "나의 비천함을 돌보셨음라"
+- 설교자: 김경진 목사 (전 시간대 동일)
+
+【성경봉독 5부】
+- 구절: 누가복음 1:46-48 (3절)
+- 내용: 마리아의 찬양 (Magnificat)
+  1) 누가복음 1:46: "내 영혼이 주를 찬양하며"
+  2) 누가복음 1:47: "내 마음이 하나님 내 구주를 기뻐하였음은"
+  3) 누가복음 1:48: "그의 여종의 비천함을 돌보셨음이라 보라 이제 후로는 만세에 나를 복이 있다 일컬으리로다"
+
+【찬송가 5부】번호·제목·이미지 상태
+- 39: 주 은혜를 받으려 - assets/hymns/039.jpg - MATCH (새로 복사)
+- 99: 주님 앞에 떨며 서서 - assets/hymns/099.jpg - MATCH (새로 복사)
+- 301: 지금까지 지내온 것 - assets/hymns/301.jpg - MATCH (이미 존재)
+- 455: 주님의 마음을 본받는 자 - assets/hymns/455.jpg - MATCH (새로 복사)
+- 630: 진리와 생명 되신 주 - assets/hymns/630.jpg - MATCH (이미 존재)
+
+【성시교독】
+- 117번: 사 35:1-8상 (13행)
+
+【OCR 원문 텍스트】
+- 저장 경로: work/tmp/extracted_20261213.txt
+- 문제: LM Studio OCR 추출 결과는 JSON에 파싱되나, 지정된 경로에 자동 저장되지 않음
+- 조치: 향후 확인을 위해 수동 파일 저장 권장
+
+【수동 확인 필요 항목】
+- OCR 원문 텍스트 파일 (extracted_20261213.txt) 지정된 경로로의 저장 확인
+- 필요 시 ocr_process.py 스크립트를 활용한 저장 재실행
+
+【Git 배포】
+- URL: https://wonspapaopenclaw.github.io/somang-worship/
+- 배포 상태: 정상 완료 (main 브랜치에 푸시됨)
