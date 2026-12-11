@@ -54,7 +54,7 @@
         {
           "label": "성시교독",
           "number": 117,
-          "reference": "구주 강림(3",
+          "reference": "구주 강림(3)",
           "reading": {
             "lines": [
               {
@@ -129,7 +129,7 @@
         },
         {
           "label": "기도",
-          "participants": "",
+          "participants": "황성규 · 김문자 · 송근존 장로 · 홍동엽 목사 · 전영진 청년플러스 부감",
           "participant": "기도자"
         },
         {
@@ -174,7 +174,7 @@
         {
           "label": "말씀",
           "title": "나의 비천함을 돌보셨음이라",
-          "preacher": "오전 7:30, 9:30, 11:30   |   오후 1:30, 3:30   예배인도 김경진 목사",
+          "preacher": "김경진 목사",
           "participant": "설교자"
         },
         {
@@ -230,31 +230,31 @@
       ],
       "timeOverrides": {
         "07:30": {
-          "prayer": "",
+          "prayer": "황성규",
           "praise": [
             "대강절 캐롤 - Zollene Reissner   베다니"
           ]
         },
         "09:30": {
-          "prayer": "",
+          "prayer": "김문자",
           "praise": [
             "땅에서는 평화 - A. Vivaldi   호산나"
           ]
         },
         "11:30": {
-          "prayer": "",
+          "prayer": "송근존 장로",
           "praise": [
             "그 어린 주 예수 - Arr. Joseph M. Martin   시온"
           ]
         },
         "13:30": {
-          "prayer": "",
+          "prayer": "홍동엽 목사",
           "praise": [
             "내가 산을 향하여 눈을 드니 - Allen Pote   할렐루야"
           ]
         },
         "15:30": {
-          "prayer": "",
+          "prayer": "전영진 청년플러스 부감",
           "praise": [
             "구유 캐럴 - Victor C. Johnson   에벤에셀"
           ]

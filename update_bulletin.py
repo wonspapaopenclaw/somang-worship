@@ -913,7 +913,7 @@ def extract_bulletin_from_image(img_b64: str, issue_date: str, bulletin_number: 
             "services": parsed["services"],
             "nextWeekPrayer": parsed.get("next_week_prayer", "")
         }
-        return bulletin_data
+        return bulletin_data, content
 
     except Exception as e:
         log(f"LM Studio 호출 실패: {e}")
@@ -944,13 +944,15 @@ def main() -> int:
 
         use_image_fallback = not text or len(text) < 100
 
+        ocr_content = ""
+
         if use_image_fallback:
             log("텍스트 추출량 부족 → 이미지 기반 분석 시도")
             bulletin_data = None
             if img_path.exists():
                 with open(img_path, "rb") as f:
                     img_b64 = base64.b64encode(f.read()).decode()
-                bulletin_data = extract_bulletin_from_image(img_b64, issue_date, info["bulletin_number"], info["pdf_url"])
+                bulletin_data, ocr_content = extract_bulletin_from_image(img_b64, issue_date, info["bulletin_number"], info["pdf_url"])
 
             if not bulletin_data:
                 log("이미지 분석 실패: 기존 latest.json 유지, 수동 검수 필요")
@@ -977,7 +979,9 @@ def main() -> int:
             bulletin_data = enrich_with_bible_data(bulletin_data)
             bulletin_data, used_hymns = enrich_with_hymn_images(bulletin_data)
             bulletin_data = enrich_with_responsive_readings(bulletin_data)
-            bulletin_data = apply_time_overrides(bulletin_data, text)
+            # OCR 텍스트 파일 저장 (PDF 추출 텍스트인 경우도 저장)
+            ocr_content = text
+            bulletin_data = apply_time_overrides(bulletin_data, ocr_content)
 
         validation = validate_bulletin(bulletin_data)
         log(f"검증 결과: valid={validation['valid']}, errors={len(validation['errors'])}, warnings={len(validation['warnings'])}")
