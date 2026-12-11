@@ -31,9 +31,9 @@
           "label": "찬송",
           "hymn": {
             "number": 39,
-            "title": "",
+            "title": "주 은혜를 받으려",
             "image": "assets/hymns/039.jpg",
-            "verifiedTitle": "",
+            "verifiedTitle": "주 은혜를 받으려",
             "verificationStatus": "MATCH"
           },
           "participant": "다같이"
@@ -120,9 +120,9 @@
           "label": "찬송",
           "hymn": {
             "number": 99,
-            "title": "",
+            "title": "주님 앞에 떨며 서서",
             "image": "assets/hymns/099.jpg",
-            "verifiedTitle": "",
+            "verifiedTitle": "주님 앞에 떨며 서서",
             "verificationStatus": "MATCH"
           },
           "participant": "다같이"
@@ -185,9 +185,9 @@
           "label": "찬송",
           "hymn": {
             "number": 301,
-            "title": "",
+            "title": "지금까지 지내온 것",
             "image": "assets/hymns/301.jpg",
-            "verifiedTitle": "",
+            "verifiedTitle": "지금까지 지내온 것",
             "verificationStatus": "MATCH"
           },
           "participant": "다같이"
@@ -196,9 +196,9 @@
           "label": "헌금",
           "hymn": {
             "number": 630,
-            "title": "",
+            "title": "진리와 생명 되신 주",
             "image": "assets/hymns/630.jpg",
-            "verifiedTitle": "",
+            "verifiedTitle": "진리와 생명 되신 주",
             "verificationStatus": "MATCH"
           },
           "participant": "다같이"
@@ -211,9 +211,9 @@
           "label": "찬송",
           "hymn": {
             "number": 455,
-            "title": "",
+            "title": "주님의 마음을 본받는 자",
             "image": "assets/hymns/455.jpg",
-            "verifiedTitle": "",
+            "verifiedTitle": "주님의 마음을 본받는 자",
             "verificationStatus": "MATCH"
           },
           "note": "끝절은 일어서서",
