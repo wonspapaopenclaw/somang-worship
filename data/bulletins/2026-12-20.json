@@ -1,0 +1,350 @@
+{
+  "issueDate": "2026-12-20",
+  "bulletinNumber": 5352026,
+  "pdfUrl": "https://somang.net/worship/info/jubo/?uid=216045&pageid=1&action=kboard_file_download&kboard-file-download-nonce=bdc13592d3&file=file1",
+  "services": [
+    {
+      "times": [
+        "07:30",
+        "09:30",
+        "11:30",
+        "13:30",
+        "15:30"
+      ],
+      "leader": "김경진 목사",
+      "order": [
+        {
+          "label": "예배로 부름",
+          "participant": "인도자"
+        },
+        {
+          "label": "송영",
+          "participant": "찬양대"
+        },
+        {
+          "label": "기원",
+          "participant": "인도자"
+        },
+        {
+          "label": "찬송",
+          "hymn": {
+            "number": 35,
+            "title": "큰 영화로신 주",
+            "image": "assets/hymns/035.jpg",
+            "verifiedTitle": "큰 영화로신 주",
+            "verificationStatus": "MATCH"
+          },
+          "participant": "일어서서"
+        },
+        {
+          "label": "참회기도",
+          "participant": "다같이"
+        },
+        {
+          "label": "사죄확인",
+          "participant": "인도자"
+        },
+        {
+          "label": "신앙고백",
+          "name": "사도신경",
+          "participant": "다같이"
+        },
+        {
+          "label": "성시교독",
+          "number": 118,
+          "reference": "구주 강림(4)",
+          "reading": {
+            "lines": [
+              {
+                "speaker": "leader",
+                "text": "나는 시온의 의가 빛 같이 예루살렘의 구원이 횃불 같이 나타나도록"
+              },
+              {
+                "speaker": "congregation",
+                "text": "시온을 위하여 잠잠하지 아니하며 예루살렘을 위하여 쉬지 아니할 것인즉"
+              },
+              {
+                "speaker": "leader",
+                "text": "이방 나라들이 네 공의를 뭇 왕이 다 네 영광을 볼 것이요"
+              },
+              {
+                "speaker": "congregation",
+                "text": "너는 여호와의 입으로 정하실 새 이름으로 일컬음이 될 것이며"
+              },
+              {
+                "speaker": "leader",
+                "text": "너는 또 여호와의 손의 아름다운 관, 네 하나님의 손이 왕관이 될 것이라"
+              },
+              {
+                "speaker": "congregation",
+                "text": "원하건대 주는 하늘을 가르고 강림하시고 주 앞에서 산들이 진동하기를"
+              },
+              {
+                "speaker": "leader",
+                "text": "불이 섶을 사르며 불이 물을 끓임 같게 하사 주의 원수들이 주의 이름을 알게 하시며 이방 나라들로 주 앞에서 떨게 하옵소서"
+              },
+              {
+                "speaker": "congregation",
+                "text": "주께서 강림하사 우리가 생각하지 못한 두려운 일을 행하시던 그 때에 산드이 주 앞에서 진동하였사오니"
+              },
+              {
+                "speaker": "all",
+                "text": "주 외에는 자기를 앙망하는 자를 위하여 이런 일을 행한 신을 예부터 들은 자도 없고 귀로 들은 자도 없고 눈으로 본 자도 없었나이다"
+              }
+            ],
+            "number": 118,
+            "reference": "사 64:1-4",
+            "title": "구주 강림(4)"
+          },
+          "participant": "앉아서"
+        },
+        {
+          "label": "찬송",
+          "hymn": {
+            "number": 105,
+            "title": "오랫동안 기다리던",
+            "image": "assets/hymns/105.jpg",
+            "verifiedTitle": "오랫동안 기다리던",
+            "verificationStatus": "MATCH"
+          },
+          "participant": "다같이"
+        },
+        {
+          "label": "기도",
+          "participants": "홍성민 목사 · 이영민 · 김환익 · 박준범 장로 · 백승남 목사",
+          "participant": "기도자"
+        },
+        {
+          "label": "성경봉독",
+          "reference": "마 1:19~21",
+          "verses": [],
+          "participant": "인도자",
+          "timeVariants": [
+            {
+              "time": "07:30",
+              "reference": "마 1:19~21",
+              "verses": [
+                {
+                  "reference": "마 1:19",
+                  "book": "마",
+                  "chapter": 1,
+                  "verse": 19,
+                  "content": "그의 남편 요셉은 의로운 사람이라 그를 드러내지 아니하고 가만히 끊고자 하여"
+                },
+                {
+                  "reference": "마 1:20",
+                  "book": "마",
+                  "chapter": 1,
+                  "verse": 20,
+                  "content": "이 일을 생각할 때에 주의 사자가 현몽하여 이르되 다윗의 자손 요셉아 네 아내 마리아 데려오기를 무서워하지 말라 그에게 잉태된 자는 성령으로 된 것이라"
+                },
+                {
+                  "reference": "마 1:21",
+                  "book": "마",
+                  "chapter": 1,
+                  "verse": 21,
+                  "content": "아들을 낳으리니 이름을 예수라 하라 이는 그가 자기 백성을 그들의 죄에서 구원할 자이심이라 하니라"
+                }
+              ]
+            },
+            {
+              "time": "09:30",
+              "reference": "마 1:19~21",
+              "verses": [
+                {
+                  "reference": "마 1:19",
+                  "book": "마",
+                  "chapter": 1,
+                  "verse": 19,
+                  "content": "그의 남편 요셉은 의로운 사람이라 그를 드러내지 아니하고 가만히 끊고자 하여"
+                },
+                {
+                  "reference": "마 1:20",
+                  "book": "마",
+                  "chapter": 1,
+                  "verse": 20,
+                  "content": "이 일을 생각할 때에 주의 사자가 현몽하여 이르되 다윗의 자손 요셉아 네 아내 마리아 데려오기를 무서워하지 말라 그에게 잉태된 자는 성령으로 된 것이라"
+                },
+                {
+                  "reference": "마 1:21",
+                  "book": "마",
+                  "chapter": 1,
+                  "verse": 21,
+                  "content": "아들을 낳으리니 이름을 예수라 하라 이는 그가 자기 백성을 그들의 죄에서 구원할 자이심이라 하니라"
+                }
+              ]
+            },
+            {
+              "time": "11:30",
+              "reference": "마 1:19~21",
+              "verses": [
+                {
+                  "reference": "마 1:19",
+                  "book": "마",
+                  "chapter": 1,
+                  "verse": 19,
+                  "content": "그의 남편 요셉은 의로운 사람이라 그를 드러내지 아니하고 가만히 끊고자 하여"
+                },
+                {
+                  "reference": "마 1:20",
+                  "book": "마",
+                  "chapter": 1,
+                  "verse": 20,
+                  "content": "이 일을 생각할 때에 주의 사자가 현몽하여 이르되 다윗의 자손 요셉아 네 아내 마리아 데려오기를 무서워하지 말라 그에게 잉태된 자는 성령으로 된 것이라"
+                },
+                {
+                  "reference": "마 1:21",
+                  "book": "마",
+                  "chapter": 1,
+                  "verse": 21,
+                  "content": "아들을 낳으리니 이름을 예수라 하라 이는 그가 자기 백성을 그들의 죄에서 구원할 자이심이라 하니라"
+                }
+              ]
+            },
+            {
+              "time": "13:30",
+              "reference": "마 1:19~21",
+              "verses": [
+                {
+                  "reference": "마 1:19",
+                  "book": "마",
+                  "chapter": 1,
+                  "verse": 19,
+                  "content": "그의 남편 요셉은 의로운 사람이라 그를 드러내지 아니하고 가만히 끊고자 하여"
+                },
+                {
+                  "reference": "마 1:20",
+                  "book": "마",
+                  "chapter": 1,
+                  "verse": 20,
+                  "content": "이 일을 생각할 때에 주의 사자가 현몽하여 이르되 다윗의 자손 요셉아 네 아내 마리아 데려오기를 무서워하지 말라 그에게 잉태된 자는 성령으로 된 것이라"
+                },
+                {
+                  "reference": "마 1:21",
+                  "book": "마",
+                  "chapter": 1,
+                  "verse": 21,
+                  "content": "아들을 낳으리니 이름을 예수라 하라 이는 그가 자기 백성을 그들의 죄에서 구원할 자이심이라 하니라"
+                }
+              ]
+            },
+            {
+              "time": "15:30",
+              "reference": "마 1:19~21",
+              "verses": [
+                {
+                  "reference": "마 1:19",
+                  "book": "마",
+                  "chapter": 1,
+                  "verse": 19,
+                  "content": "그의 남편 요셉은 의로운 사람이라 그를 드러내지 아니하고 가만히 끊고자 하여"
+                },
+                {
+                  "reference": "마 1:20",
+                  "book": "마",
+                  "chapter": 1,
+                  "verse": 20,
+                  "content": "이 일을 생각할 때에 주의 사자가 현몽하여 이르되 다윗의 자손 요셉아 네 아내 마리아 데려오기를 무서워하지 말라 그에게 잉태된 자는 성령으로 된 것이라"
+                },
+                {
+                  "reference": "마 1:21",
+                  "book": "마",
+                  "chapter": 1,
+                  "verse": 21,
+                  "content": "아들을 낳으리니 이름을 예수라 하라 이는 그가 자기 백성을 그들의 죄에서 구원할 자이심이라 하니라"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "찬양",
+          "items": [
+            {
+              "title": "성탄송가",
+              "composer": "Arr. Philip Gordon",
+              "choir": "베다니"
+            },
+            {
+              "title": "성삼위 일체께",
+              "composer": "A. Vivaldi",
+              "choir": "호산나"
+            },
+            {
+              "title": "거룩한 밤",
+              "composer": "Arr. Joseph M. Martin",
+              "choir": "시온"
+            },
+            {
+              "title": "참좋으신 주님",
+              "composer": "김기영",
+              "choir": "할렐루야"
+            },
+            {
+              "title": "영광을 주 하나님께",
+              "composer": "Arr. Mark Hayes",
+              "choir": "에벤에셀"
+            }
+          ],
+          "participant": "찬양대"
+        },
+        {
+          "label": "말씀",
+          "title": "단 한마디도 남기지 않은 사람, 요셉",
+          "preacher": "김경진 목사",
+          "participant": "설교자"
+        },
+        {
+          "label": "기도",
+          "participant": "설교자"
+        },
+        {
+          "label": "찬송",
+          "hymn": {
+            "number": 120,
+            "title": "오 베들레헴 작은 골",
+            "image": "assets/hymns/120.jpg",
+            "verifiedTitle": "오 베들레헴 작은 골",
+            "verificationStatus": "MATCH"
+          },
+          "participant": "다같이"
+        },
+        {
+          "label": "헌금",
+          "hymn": {
+            "number": 630,
+            "title": "진리와 생명 되신 주",
+            "image": "assets/hymns/630.jpg",
+            "verifiedTitle": "진리와 생명 되신 주",
+            "verificationStatus": "MATCH"
+          },
+          "participant": "다같이"
+        },
+        {
+          "label": "헌금기도",
+          "participant": "인도자"
+        },
+        {
+          "label": "찬송",
+          "hymn": {
+            "number": 118,
+            "title": "영광 나라 천사들아",
+            "image": "assets/hymns/118.jpg",
+            "verifiedTitle": "영광 나라 천사들아",
+            "verificationStatus": "MATCH"
+          },
+          "note": "끝절은 일어서서",
+          "participant": "다같이"
+        },
+        {
+          "label": "축도",
+          "participant": "설교자"
+        },
+        {
+          "label": "송영",
+          "participant": "찬양대"
+        }
+      ]
+    }
+  ]
+}
