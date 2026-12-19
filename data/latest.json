@@ -1,6 +1,6 @@
 {
   "issueDate": "2026-12-20",
-  "bulletinNumber": 5352026,
+  "bulletinNumber": 2571,
   "pdfUrl": "https://somang.net/worship/info/jubo/?uid=216045&pageid=1&action=kboard_file_download&kboard-file-download-nonce=bdc13592d3&file=file1",
   "services": [
     {
@@ -344,7 +344,45 @@
           "label": "송영",
           "participant": "찬양대"
         }
-      ]
+      ],
+      "timeOverrides": {
+        "07:30": {
+          "prayer": "홍성민 목사",
+          "praise": [
+            "성탄송가 - Arr. Philip Gordon   베다니"
+          ],
+          "sermon_prayer": "김경진 목사"
+        },
+        "09:30": {
+          "prayer": "이영민",
+          "praise": [
+            "성삼위 일체께 - A. Vivaldi   호산나"
+          ],
+          "sermon_prayer": "김경진 목사"
+        },
+        "11:30": {
+          "prayer": "김환익",
+          "praise": [
+            "거룩한 밤 - Arr. Joseph M. Martin   시온"
+          ],
+          "sermon_prayer": "김경진 목사"
+        },
+        "13:30": {
+          "prayer": "박준범 장로",
+          "praise": [
+            "참좋으신 주님 - 김기영   할렐루야"
+          ],
+          "sermon_prayer": "김경진 목사"
+        },
+        "15:30": {
+          "prayer": "백승남 목사",
+          "praise": [
+            "영광을 주 하나님께 - Arr. Mark Hayes   에벤에셀"
+          ],
+          "sermon_prayer": "김경진 목사"
+        }
+      }
     }
-  ]
+  ],
+  "nextWeekPrayer": "이한웅 장로 · 박형진 목사 · 홍석빈 · 김영기 장로 · 윤성관 5부찬양 팀장"
 }

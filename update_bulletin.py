@@ -29,6 +29,34 @@ LATEST_JSON = DATA_DIR / "latest.json"
 
 JUBO_URL = "https://somang.net/worship/info/jubo/"
 
+# OCR 원문 저장 위치 (수동 검증용)
+WORK_TMP_DIR = BASE_DIR.parent / "work" / "tmp"
+
+
+def save_ocr_text(issue_date: str, text: str) -> None:
+    """추출/OCR 원문 텍스트를 work/tmp/extracted_YYYYMMDD.txt 로 저장"""
+    try:
+        WORK_TMP_DIR.mkdir(parents=True, exist_ok=True)
+        ymd = datetime.strptime(issue_date, "%Y-%m-%d").strftime("%Y%m%d")
+        path = WORK_TMP_DIR / f"extracted_{ymd}.txt"
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(text)
+        log(f"OCR 원문 저장: {path.name}")
+    except Exception as e:
+        log(f"OCR 원문 저장 실패: {e}")
+
+
+def extract_bulletin_number_from_text(text: str, fallback: int | None) -> int | None:
+    """PDF/OCR 텍스트에서 '제 XXXX 호' 추출. 없으면 KBoard 번호 폴백.
+
+    KBoard 제목의 no.XXXXXXX는 게시판 UID(예: 5352026)일 수 있어
+    텍스트에서 제호 패턴을 먼저 확인한다.
+    """
+    m = re.search(r"제\s*(\d+)\s*호", text or "")
+    if m:
+        return int(m.group(1))
+    return fallback
+
 # LM Studio 설정 (선택적)
 LM_STUDIO_URL = os.getenv("LM_STUDIO_URL", "http://localhost:1234/v1/chat/completions")
 LM_STUDIO_MODEL = os.getenv("LM_STUDIO_MODEL", "allenai/olmocr-2-7b")
@@ -640,12 +668,20 @@ def apply_time_overrides(bulletin_data: dict, full_text: str) -> dict:
         # 기도자 리스트 추출 (원본 텍스트에서 직접 추출)
         prayer_names = []
         # "기도 강종원 · 이한웅 장로 · 한정운 목사 · 홍석빈 장로 · 박미정 대학부 부감" 패턴 찾기
-        prayer_match = re.search(r"기도\s+(.+?)(?:\n|$)", full_text)
-        if prayer_match:
-            participant = prayer_match.group(1).strip()
-            # · , 으로 분리
-            prayer_names = [name.strip() for name in re.split(r"[·,]", participant) if name.strip()]
-        
+        # '기도 설교자' 같은 항목은 제외 (여러 이름 구분자 '·'/',' 포함만 허용)
+        for m in re.finditer(r"(?:^|\n)\s*기도\s+(.+?)(?:\n|$)", full_text):
+            candidate = m.group(1).strip()
+            if "·" in candidate or "," in candidate:
+                prayer_names = [name.strip() for name in re.split(r"[·,]", candidate) if name.strip()]
+                break
+
+        # 설교자 (세 번째 기도: 말씀 후) — order에서 말씀.preacher 추출
+        sermon_prayer = ""
+        for item in service.get("order", []):
+            if item.get("label") == "말씀" and item.get("preacher"):
+                sermon_prayer = item["preacher"]
+                break
+
         for i, time_str in enumerate(times):
             time_overrides[time_str] = {"prayer": "", "praise": []}
             escaped_time = re.escape(time_str)
@@ -667,7 +703,22 @@ def apply_time_overrides(bulletin_data: dict, full_text: str) -> dict:
                 time_overrides[time_str]["praise"] = [match2.group(1).strip()]
             # 텍스트에 없으면 찬양 곡 리스트에서 순서대로 할당
             elif praise_items and i < len(praise_items):
-                time_overrides[time_str]["praise"] = [praise_items[i]]
+                p = praise_items[i]
+                if isinstance(p, dict):
+                    # dict 형식 (title/composer/choir) → 12-13 주보와 동일한 문자열 형식
+                    time_overrides[time_str]["praise"] = [
+                        f"{p.get('title','')} - {p.get('composer','')}   {p.get('choir','')}".rstrip()
+                    ]
+                else:
+                    time_overrides[time_str]["praise"] = [p]
+
+            # 세 번째 기도(말씀 후)는 설교자가 인도 — sermon_prayer에만 저장
+            if sermon_prayer:
+                time_overrides[time_str]["sermon_prayer"] = sermon_prayer
+
+        # 기도자가 매핑되지 않았으면 경고 (수동 검수용)
+        if not prayer_names:
+            log("WARNING: 기도자 이름이 텍스트에서 추출되지 않음 (timeOverrides.prayer 비어있음)")
 
         service["timeOverrides"] = time_overrides
 
@@ -862,6 +913,7 @@ def extract_bulletin_from_image(img_b64: str, issue_date: str, bulletin_number: 
     prompt = """이 소망교회 주보 이미지에서 모든 텍스트를 순서대로 추출해줘.
 
 주보에 있는 모든 텍스트를 있는 그대로 출력해줘:
+- 상단 주보 번호 (예: "제 2571 호" — 날짜 옆에 있는 번호를 반드시 포함)
 - 예배 순서 (예배로 부름, 송영, 기도, 찬송, 참회기도, 사죄확인, 신앙고백, 성시교독, 성경봉독, 찬양, 말씀, 헌금, 헌금기도, 축도, 송영 등)
 - 각 순서의 참여자, 찬송가 번호/제목, 교독문 번호, 성경 구절, 설교 제목/설교자
 - 예배 인도자, 시간별 정보 (07:30, 09:30, 11:30, 13:30, 15:30)
@@ -897,11 +949,9 @@ def extract_bulletin_from_image(img_b64: str, issue_date: str, bulletin_number: 
         log(f"OCR 원본 내용: {content[:1000]}")
 
         # OCR 텍스트에서 주보 번호 추출 (제 XXXX 호)
-        ocr_bulletin_number = bulletin_number
-        ocr_match = re.search(r"제\s*(\d+)\s*호", content)
-        if ocr_match:
-            ocr_bulletin_number = int(ocr_match.group(1))
-            log(f"OCR에서 주보 번호 추출: 제 {ocr_bulletin_number} 호")
+        ocr_bulletin_number = extract_bulletin_number_from_text(content, bulletin_number)
+        if ocr_bulletin_number != bulletin_number:
+            log(f"OCR에서 주보 번호 추출: 제 {ocr_bulletin_number} 호 (KBoard {bulletin_number} 대신 사용)")
 
         # 추출된 텍스트를 기존 파싱 함수로 처리
         parsed = parse_bulletin_text(content)
@@ -963,13 +1013,20 @@ def main() -> int:
             bulletin_data = enrich_with_bible_data(bulletin_data)
             bulletin_data, used_hymns = enrich_with_hymn_images(bulletin_data)
             bulletin_data = enrich_with_responsive_readings(bulletin_data)
-            bulletin_data = apply_time_overrides(bulletin_data, "")
+            # OCR 원문 저장 (수동 검증용) + 기도자/찬양대 매핑에 OCR 텍스트 사용
+            save_ocr_text(issue_date, ocr_content)
+            bulletin_data = apply_time_overrides(bulletin_data, ocr_content)
 
         else:
             parsed = parse_bulletin_text(text)
+            # KBoard 제목 번호는 게시판 UID일 수 있어 PDF 텍스트의 '제 XXXX 호' 우선 사용
+            kboard_number = info["bulletin_number"]
+            resolved_number = extract_bulletin_number_from_text(text, kboard_number)
+            if resolved_number != kboard_number:
+                log(f"PDF 텍스트에서 주보 번호 추출: 제 {resolved_number} 호 (KBoard {kboard_number} 대신 사용)")
             bulletin_data = {
                 "issueDate": issue_date,
-                "bulletinNumber": info["bulletin_number"],
+                "bulletinNumber": resolved_number,
                 "sourcePdf": info["pdf_url"],
                 "page": 1,
                 "services": parsed["services"],
@@ -981,6 +1038,7 @@ def main() -> int:
             bulletin_data = enrich_with_responsive_readings(bulletin_data)
             # OCR 텍스트 파일 저장 (PDF 추출 텍스트인 경우도 저장)
             ocr_content = text
+            save_ocr_text(issue_date, ocr_content)
             bulletin_data = apply_time_overrides(bulletin_data, ocr_content)
 
         validation = validate_bulletin(bulletin_data)
