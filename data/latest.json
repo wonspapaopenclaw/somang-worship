@@ -31,10 +31,10 @@
           "label": "찬송",
           "hymn": {
             "number": 66,
-            "title": "",
-            "image": "",
-            "verifiedTitle": "",
-            "verificationStatus": "MISSING"
+            "title": "다 감사드리세",
+            "image": "assets/hymns/066.jpg",
+            "verifiedTitle": "다 감사드리세",
+            "verificationStatus": "MATCH"
           },
           "participant": "다같이"
         },
@@ -116,9 +116,9 @@
           "label": "찬송",
           "hymn": {
             "number": 370,
-            "title": "",
+            "title": "주안에 있는 나에게",
             "image": "assets/hymns/370.jpg",
-            "verifiedTitle": "",
+            "verifiedTitle": "주안에 있는 나에게",
             "verificationStatus": "MATCH"
           },
           "participant": "다같이"
@@ -161,7 +161,179 @@
               "content": "그러므로 우리는 기회 있는 대로 모든 이에게 착한 일을 하되 더욱 믿음의 가정들에게 할지니라"
             }
           ],
-          "participant": "인도자"
+          "participant": "인도자",
+          "timeVariants": [
+            {
+              "time": "07:30",
+              "reference": "갈 6:7-10",
+              "verses": [
+                {
+                  "reference": "갈라디아서 6:7",
+                  "book": "갈",
+                  "chapter": 6,
+                  "verse": 7,
+                  "content": "스스로 속이지 말라 하나님은 업신여김을 받지 아니하시나니 사람이 무엇으로 심든지 그대로 거두리라"
+                },
+                {
+                  "reference": "갈라디아서 6:8",
+                  "book": "갈",
+                  "chapter": 6,
+                  "verse": 8,
+                  "content": "자기의 육체를 위하여 심는 자는 육체로부터 썩어질 것을 거두고 성령을 위하여 심는 자는 성령으로부터 영생을 거두리라"
+                },
+                {
+                  "reference": "갈라디아서 6:9",
+                  "book": "갈",
+                  "chapter": 6,
+                  "verse": 9,
+                  "content": "우리가 선을 행하되 낙심하지 말지니 포기하지 아니하면 때가 이르매 거두리라"
+                },
+                {
+                  "reference": "갈라디아서 6:10",
+                  "book": "갈",
+                  "chapter": 6,
+                  "verse": 10,
+                  "content": "그러므로 우리는 기회 있는 대로 모든 이에게 착한 일을 하되 더욱 믿음의 가정들에게 할지니라"
+                }
+              ]
+            },
+            {
+              "time": "09:30",
+              "reference": "갈 6:7-10",
+              "verses": [
+                {
+                  "reference": "갈라디아서 6:7",
+                  "book": "갈",
+                  "chapter": 6,
+                  "verse": 7,
+                  "content": "스스로 속이지 말라 하나님은 업신여김을 받지 아니하시나니 사람이 무엇으로 심든지 그대로 거두리라"
+                },
+                {
+                  "reference": "갈라디아서 6:8",
+                  "book": "갈",
+                  "chapter": 6,
+                  "verse": 8,
+                  "content": "자기의 육체를 위하여 심는 자는 육체로부터 썩어질 것을 거두고 성령을 위하여 심는 자는 성령으로부터 영생을 거두리라"
+                },
+                {
+                  "reference": "갈라디아서 6:9",
+                  "book": "갈",
+                  "chapter": 6,
+                  "verse": 9,
+                  "content": "우리가 선을 행하되 낙심하지 말지니 포기하지 아니하면 때가 이르매 거두리라"
+                },
+                {
+                  "reference": "갈라디아서 6:10",
+                  "book": "갈",
+                  "chapter": 6,
+                  "verse": 10,
+                  "content": "그러므로 우리는 기회 있는 대로 모든 이에게 착한 일을 하되 더욱 믿음의 가정들에게 할지니라"
+                }
+              ]
+            },
+            {
+              "time": "11:30",
+              "reference": "갈 6:7-10",
+              "verses": [
+                {
+                  "reference": "갈라디아서 6:7",
+                  "book": "갈",
+                  "chapter": 6,
+                  "verse": 7,
+                  "content": "스스로 속이지 말라 하나님은 업신여김을 받지 아니하시나니 사람이 무엇으로 심든지 그대로 거두리라"
+                },
+                {
+                  "reference": "갈라디아서 6:8",
+                  "book": "갈",
+                  "chapter": 6,
+                  "verse": 8,
+                  "content": "자기의 육체를 위하여 심는 자는 육체로부터 썩어질 것을 거두고 성령을 위하여 심는 자는 성령으로부터 영생을 거두리라"
+                },
+                {
+                  "reference": "갈라디아서 6:9",
+                  "book": "갈",
+                  "chapter": 6,
+                  "verse": 9,
+                  "content": "우리가 선을 행하되 낙심하지 말지니 포기하지 아니하면 때가 이르매 거두리라"
+                },
+                {
+                  "reference": "갈라디아서 6:10",
+                  "book": "갈",
+                  "chapter": 6,
+                  "verse": 10,
+                  "content": "그러므로 우리는 기회 있는 대로 모든 이에게 착한 일을 하되 더욱 믿음의 가정들에게 할지니라"
+                }
+              ]
+            },
+            {
+              "time": "13:30",
+              "reference": "갈 6:7-10",
+              "verses": [
+                {
+                  "reference": "갈라디아서 6:7",
+                  "book": "갈",
+                  "chapter": 6,
+                  "verse": 7,
+                  "content": "스스로 속이지 말라 하나님은 업신여김을 받지 아니하시나니 사람이 무엇으로 심든지 그대로 거두리라"
+                },
+                {
+                  "reference": "갈라디아서 6:8",
+                  "book": "갈",
+                  "chapter": 6,
+                  "verse": 8,
+                  "content": "자기의 육체를 위하여 심는 자는 육체로부터 썩어질 것을 거두고 성령을 위하여 심는 자는 성령으로부터 영생을 거두리라"
+                },
+                {
+                  "reference": "갈라디아서 6:9",
+                  "book": "갈",
+                  "chapter": 6,
+                  "verse": 9,
+                  "content": "우리가 선을 행하되 낙심하지 말지니 포기하지 아니하면 때가 이르매 거두리라"
+                },
+                {
+                  "reference": "갈라디아서 6:10",
+                  "book": "갈",
+                  "chapter": 6,
+                  "verse": 10,
+                  "content": "그러므로 우리는 기회 있는 대로 모든 이에게 착한 일을 하되 더욱 믿음의 가정들에게 할지니라"
+                }
+              ]
+            },
+            {
+              "time": "15:30",
+              "reference": "갈 6:7-10",
+              "verses": [
+                {
+                  "reference": "갈라디아서 6:7",
+                  "book": "갈",
+                  "chapter": 6,
+                  "verse": 7,
+                  "content": "스스로 속이지 말라 하나님은 업신여김을 받지 아니하시나니 사람이 무엇으로 심든지 그대로 거두리라"
+                },
+                {
+                  "reference": "갈라디아서 6:8",
+                  "book": "갈",
+                  "chapter": 6,
+                  "verse": 8,
+                  "content": "자기의 육체를 위하여 심는 자는 육체로부터 썩어질 것을 거두고 성령을 위하여 심는 자는 성령으로부터 영생을 거두리라"
+                },
+                {
+                  "reference": "갈라디아서 6:9",
+                  "book": "갈",
+                  "chapter": 6,
+                  "verse": 9,
+                  "content": "우리가 선을 행하되 낙심하지 말지니 포기하지 아니하면 때가 이르매 거두리라"
+                },
+                {
+                  "reference": "갈라디아서 6:10",
+                  "book": "갈",
+                  "chapter": 6,
+                  "verse": 10,
+                  "content": "그러므로 우리는 기회 있는 대로 모든 이에게 착한 일을 하되 더욱 믿음의 가정들에게 할지니라"
+                }
+              ]
+            }
+          ]
         },
         {
           "label": "찬양",
@@ -188,9 +360,9 @@
           "label": "찬송",
           "hymn": {
             "number": 310,
-            "title": "",
+            "title": "아 하나님의 은혜로",
             "image": "assets/hymns/310.jpg",
-            "verifiedTitle": "",
+            "verifiedTitle": "아 하나님의 은혜로",
             "verificationStatus": "MATCH"
           },
           "participant": "다같이"
@@ -199,9 +371,9 @@
           "label": "헌금",
           "hymn": {
             "number": 630,
-            "title": "",
+            "title": "진리와 생명 되신 주",
             "image": "assets/hymns/630.jpg",
-            "verifiedTitle": "",
+            "verifiedTitle": "진리와 생명 되신 주",
             "verificationStatus": "MATCH"
           },
           "participant": "다같이"
@@ -214,9 +386,9 @@
           "label": "찬송",
           "hymn": {
             "number": 384,
-            "title": "",
+            "title": "나의 갈길 다 가도록",
             "image": "assets/hymns/384.jpg",
-            "verifiedTitle": "",
+            "verifiedTitle": "나의 갈길 다 가도록",
             "verificationStatus": "MATCH"
           },
           "note": "끝절은 일어서서",
