@@ -1,9 +1,11 @@
 {
-  "issueDate": "2026-12-20",
-  "bulletinNumber": 2571,
-  "pdfUrl": "https://somang.net/worship/info/jubo/?uid=216045&pageid=1&action=kboard_file_download&kboard-file-download-nonce=bdc13592d3&file=file1",
+  "issueDate": "2026-12-27",
+  "bulletinNumber": 2572,
+  "sourcePdf": "https://somang.net/worship/info/jubo/?uid=216069&pageid=1&action=kboard_file_download&kboard-file-download-nonce=f516ca348f&file=file1",
+  "page": 1,
   "services": [
     {
+      "name": "주일예배",
       "times": [
         "07:30",
         "09:30",
@@ -11,7 +13,7 @@
         "13:30",
         "15:30"
       ],
-      "leader": "김경진 목사",
+      "leader": "예배인도 김경진 목사",
       "order": [
         {
           "label": "예배로 부름",
@@ -28,13 +30,13 @@
         {
           "label": "찬송",
           "hymn": {
-            "number": 35,
-            "title": "큰 영화로신 주",
-            "image": "assets/hymns/035.jpg",
-            "verifiedTitle": "큰 영화로신 주",
-            "verificationStatus": "MATCH"
+            "number": 66,
+            "title": "",
+            "image": "",
+            "verifiedTitle": "",
+            "verificationStatus": "MISSING"
           },
-          "participant": "일어서서"
+          "participant": "다같이"
         },
         {
           "label": "참회기도",
@@ -51,247 +53,131 @@
         },
         {
           "label": "성시교독",
-          "number": 118,
-          "reference": "구주 강림(4)",
+          "number": 87,
+          "reference": "요한계시록 21장",
           "reading": {
             "lines": [
               {
                 "speaker": "leader",
-                "text": "나는 시온의 의가 빛 같이 예루살렘의 구원이 횃불 같이 나타나도록"
+                "text": "또 내가 새 하늘과 새 땅을 보니"
               },
               {
                 "speaker": "congregation",
-                "text": "시온을 위하여 잠잠하지 아니하며 예루살렘을 위하여 쉬지 아니할 것인즉"
+                "text": "처음 하늘과 처음 땅이 없어졌고 바다도 다시 있지 않더라"
               },
               {
                 "speaker": "leader",
-                "text": "이방 나라들이 네 공의를 뭇 왕이 다 네 영광을 볼 것이요"
+                "text": "또 내가 보매 거룩한 성 새 예루살렘이 하나님께로부터 하늘에서 내려오니"
               },
               {
                 "speaker": "congregation",
-                "text": "너는 여호와의 입으로 정하실 새 이름으로 일컬음이 될 것이며"
+                "text": "그 준비한 것이 신부가 남편을 위하여 단장한 것 같더라"
               },
               {
                 "speaker": "leader",
-                "text": "너는 또 여호와의 손의 아름다운 관, 네 하나님의 손이 왕관이 될 것이라"
+                "text": "내가 들으니 보좌에서 큰 음성이 나서 이르되"
               },
               {
                 "speaker": "congregation",
-                "text": "원하건대 주는 하늘을 가르고 강림하시고 주 앞에서 산들이 진동하기를"
+                "text": "보라 하나님의 장막이 사람들과 함께 있으매"
               },
               {
                 "speaker": "leader",
-                "text": "불이 섶을 사르며 불이 물을 끓임 같게 하사 주의 원수들이 주의 이름을 알게 하시며 이방 나라들로 주 앞에서 떨게 하옵소서"
+                "text": "하나님이 그들과 함께 계시리니 그들은 하나님의 백성이 되고"
               },
               {
                 "speaker": "congregation",
-                "text": "주께서 강림하사 우리가 생각하지 못한 두려운 일을 행하시던 그 때에 산드이 주 앞에서 진동하였사오니"
+                "text": "하나님은 친히 그들과 함께 계셔서 모든 눈물을 그 눈에서 닦아 주시니"
               },
               {
-                "speaker": "all",
-                "text": "주 외에는 자기를 앙망하는 자를 위하여 이런 일을 행한 신을 예부터 들은 자도 없고 귀로 들은 자도 없고 눈으로 본 자도 없었나이다"
+                "speaker": "leader",
+                "text": "다시는 사망이 없고 애통하는 것이나 곡하는 것이나 아픈 것이 다시 있지 아니하리니"
+              },
+              {
+                "speaker": "congregation",
+                "text": "처음 것들이 다 지나갔음이러라"
+              },
+              {
+                "speaker": "leader",
+                "text": "보좌에 앉으신 이가 이르시되"
+              },
+              {
+                "speaker": "congregation",
+                "text": "보라 내가 만물을 새롭게 하노라"
               }
             ],
-            "number": 118,
-            "reference": "사 64:1-4",
-            "title": "구주 강림(4)"
+            "number": 87,
+            "reference": "1-5상",
+            "title": "요한계시록 21장"
           },
           "participant": "앉아서"
         },
         {
           "label": "찬송",
           "hymn": {
-            "number": 105,
-            "title": "오랫동안 기다리던",
-            "image": "assets/hymns/105.jpg",
-            "verifiedTitle": "오랫동안 기다리던",
+            "number": 370,
+            "title": "",
+            "image": "assets/hymns/370.jpg",
+            "verifiedTitle": "",
             "verificationStatus": "MATCH"
           },
           "participant": "다같이"
         },
         {
           "label": "기도",
-          "participants": "홍성민 목사 · 이영민 · 김환익 · 박준범 장로 · 백승남 목사",
+          "participants": "",
           "participant": "기도자"
         },
         {
           "label": "성경봉독",
-          "reference": "마 1:19~21",
-          "verses": [],
-          "participant": "인도자",
-          "timeVariants": [
+          "reference": "갈 6:7-10",
+          "verses": [
             {
-              "time": "07:30",
-              "reference": "마 1:19~21",
-              "verses": [
-                {
-                  "reference": "마 1:19",
-                  "book": "마",
-                  "chapter": 1,
-                  "verse": 19,
-                  "content": "그의 남편 요셉은 의로운 사람이라 그를 드러내지 아니하고 가만히 끊고자 하여"
-                },
-                {
-                  "reference": "마 1:20",
-                  "book": "마",
-                  "chapter": 1,
-                  "verse": 20,
-                  "content": "이 일을 생각할 때에 주의 사자가 현몽하여 이르되 다윗의 자손 요셉아 네 아내 마리아 데려오기를 무서워하지 말라 그에게 잉태된 자는 성령으로 된 것이라"
-                },
-                {
-                  "reference": "마 1:21",
-                  "book": "마",
-                  "chapter": 1,
-                  "verse": 21,
-                  "content": "아들을 낳으리니 이름을 예수라 하라 이는 그가 자기 백성을 그들의 죄에서 구원할 자이심이라 하니라"
-                }
-              ]
+              "reference": "갈라디아서 6:7",
+              "book": "갈",
+              "chapter": 6,
+              "verse": 7,
+              "content": "스스로 속이지 말라 하나님은 업신여김을 받지 아니하시나니 사람이 무엇으로 심든지 그대로 거두리라"
             },
             {
-              "time": "09:30",
-              "reference": "마 1:19~21",
-              "verses": [
-                {
-                  "reference": "마 1:19",
-                  "book": "마",
-                  "chapter": 1,
-                  "verse": 19,
-                  "content": "그의 남편 요셉은 의로운 사람이라 그를 드러내지 아니하고 가만히 끊고자 하여"
-                },
-                {
-                  "reference": "마 1:20",
-                  "book": "마",
-                  "chapter": 1,
-                  "verse": 20,
-                  "content": "이 일을 생각할 때에 주의 사자가 현몽하여 이르되 다윗의 자손 요셉아 네 아내 마리아 데려오기를 무서워하지 말라 그에게 잉태된 자는 성령으로 된 것이라"
-                },
-                {
-                  "reference": "마 1:21",
-                  "book": "마",
-                  "chapter": 1,
-                  "verse": 21,
-                  "content": "아들을 낳으리니 이름을 예수라 하라 이는 그가 자기 백성을 그들의 죄에서 구원할 자이심이라 하니라"
-                }
-              ]
+              "reference": "갈라디아서 6:8",
+              "book": "갈",
+              "chapter": 6,
+              "verse": 8,
+              "content": "자기의 육체를 위하여 심는 자는 육체로부터 썩어질 것을 거두고 성령을 위하여 심는 자는 성령으로부터 영생을 거두리라"
             },
             {
-              "time": "11:30",
-              "reference": "마 1:19~21",
-              "verses": [
-                {
-                  "reference": "마 1:19",
-                  "book": "마",
-                  "chapter": 1,
-                  "verse": 19,
-                  "content": "그의 남편 요셉은 의로운 사람이라 그를 드러내지 아니하고 가만히 끊고자 하여"
-                },
-                {
-                  "reference": "마 1:20",
-                  "book": "마",
-                  "chapter": 1,
-                  "verse": 20,
-                  "content": "이 일을 생각할 때에 주의 사자가 현몽하여 이르되 다윗의 자손 요셉아 네 아내 마리아 데려오기를 무서워하지 말라 그에게 잉태된 자는 성령으로 된 것이라"
-                },
-                {
-                  "reference": "마 1:21",
-                  "book": "마",
-                  "chapter": 1,
-                  "verse": 21,
-                  "content": "아들을 낳으리니 이름을 예수라 하라 이는 그가 자기 백성을 그들의 죄에서 구원할 자이심이라 하니라"
-                }
-              ]
+              "reference": "갈라디아서 6:9",
+              "book": "갈",
+              "chapter": 6,
+              "verse": 9,
+              "content": "우리가 선을 행하되 낙심하지 말지니 포기하지 아니하면 때가 이르매 거두리라"
             },
             {
-              "time": "13:30",
-              "reference": "마 1:19~21",
-              "verses": [
-                {
-                  "reference": "마 1:19",
-                  "book": "마",
-                  "chapter": 1,
-                  "verse": 19,
-                  "content": "그의 남편 요셉은 의로운 사람이라 그를 드러내지 아니하고 가만히 끊고자 하여"
-                },
-                {
-                  "reference": "마 1:20",
-                  "book": "마",
-                  "chapter": 1,
-                  "verse": 20,
-                  "content": "이 일을 생각할 때에 주의 사자가 현몽하여 이르되 다윗의 자손 요셉아 네 아내 마리아 데려오기를 무서워하지 말라 그에게 잉태된 자는 성령으로 된 것이라"
-                },
-                {
-                  "reference": "마 1:21",
-                  "book": "마",
-                  "chapter": 1,
-                  "verse": 21,
-                  "content": "아들을 낳으리니 이름을 예수라 하라 이는 그가 자기 백성을 그들의 죄에서 구원할 자이심이라 하니라"
-                }
-              ]
-            },
-            {
-              "time": "15:30",
-              "reference": "마 1:19~21",
-              "verses": [
-                {
-                  "reference": "마 1:19",
-                  "book": "마",
-                  "chapter": 1,
-                  "verse": 19,
-                  "content": "그의 남편 요셉은 의로운 사람이라 그를 드러내지 아니하고 가만히 끊고자 하여"
-                },
-                {
-                  "reference": "마 1:20",
-                  "book": "마",
-                  "chapter": 1,
-                  "verse": 20,
-                  "content": "이 일을 생각할 때에 주의 사자가 현몽하여 이르되 다윗의 자손 요셉아 네 아내 마리아 데려오기를 무서워하지 말라 그에게 잉태된 자는 성령으로 된 것이라"
-                },
-                {
-                  "reference": "마 1:21",
-                  "book": "마",
-                  "chapter": 1,
-                  "verse": 21,
-                  "content": "아들을 낳으리니 이름을 예수라 하라 이는 그가 자기 백성을 그들의 죄에서 구원할 자이심이라 하니라"
-                }
-              ]
+              "reference": "갈라디아서 6:10",
+              "book": "갈",
+              "chapter": 6,
+              "verse": 10,
+              "content": "그러므로 우리는 기회 있는 대로 모든 이에게 착한 일을 하되 더욱 믿음의 가정들에게 할지니라"
             }
-          ]
+          ],
+          "participant": "인도자"
         },
         {
           "label": "찬양",
           "items": [
-            {
-              "title": "성탄송가",
-              "composer": "Arr. Philip Gordon",
-              "choir": "베다니"
-            },
-            {
-              "title": "성삼위 일체께",
-              "composer": "A. Vivaldi",
-              "choir": "호산나"
-            },
-            {
-              "title": "거룩한 밤",
-              "composer": "Arr. Joseph M. Martin",
-              "choir": "시온"
-            },
-            {
-              "title": "참좋으신 주님",
-              "composer": "김기영",
-              "choir": "할렐루야"
-            },
-            {
-              "title": "영광을 주 하나님께",
-              "composer": "Arr. Mark Hayes",
-              "choir": "에벤에셀"
-            }
+            "볼지어나 내가 네 앞에 열린 문을 두었으되 - 김신웅 베다니",
+            "주는 우리 요새 - J. Brahms 호산나",
+            "주의 은혜라 - Arr. 김재훈, 손경민 시온",
+            "바다 저편으로 - Arther T. Crook 할렐루야",
+            "주의 은혜라 - 지혜정 에벤에셀"
           ],
           "participant": "찬양대"
         },
         {
           "label": "말씀",
-          "title": "단 한마디도 남기지 않은 사람, 요셉",
-          "preacher": "김경진 목사",
+          "title": "선함이 변지지 않은 세대를 건너며",
+          "preacher": "예배인도 김경진 목사",
           "participant": "설교자"
         },
         {
@@ -301,10 +187,10 @@
         {
           "label": "찬송",
           "hymn": {
-            "number": 120,
-            "title": "오 베들레헴 작은 골",
-            "image": "assets/hymns/120.jpg",
-            "verifiedTitle": "오 베들레헴 작은 골",
+            "number": 310,
+            "title": "",
+            "image": "assets/hymns/310.jpg",
+            "verifiedTitle": "",
             "verificationStatus": "MATCH"
           },
           "participant": "다같이"
@@ -313,9 +199,9 @@
           "label": "헌금",
           "hymn": {
             "number": 630,
-            "title": "진리와 생명 되신 주",
+            "title": "",
             "image": "assets/hymns/630.jpg",
-            "verifiedTitle": "진리와 생명 되신 주",
+            "verifiedTitle": "",
             "verificationStatus": "MATCH"
           },
           "participant": "다같이"
@@ -327,10 +213,10 @@
         {
           "label": "찬송",
           "hymn": {
-            "number": 118,
-            "title": "영광 나라 천사들아",
-            "image": "assets/hymns/118.jpg",
-            "verifiedTitle": "영광 나라 천사들아",
+            "number": 384,
+            "title": "",
+            "image": "assets/hymns/384.jpg",
+            "verifiedTitle": "",
             "verificationStatus": "MATCH"
           },
           "note": "끝절은 일어서서",
@@ -347,42 +233,42 @@
       ],
       "timeOverrides": {
         "07:30": {
-          "prayer": "홍성민 목사",
+          "prayer": "이한웅 장로",
           "praise": [
-            "성탄송가 - Arr. Philip Gordon   베다니"
+            "볼지어나 내가 네 앞에 열린 문을 두었으되 - 김신웅 베다니"
           ],
-          "sermon_prayer": "김경진 목사"
+          "sermon_prayer": "예배인도 김경진 목사"
         },
         "09:30": {
-          "prayer": "이영민",
+          "prayer": "박형진 목사",
           "praise": [
-            "성삼위 일체께 - A. Vivaldi   호산나"
+            "주는 우리 요새 - J. Brahms 호산나"
           ],
-          "sermon_prayer": "김경진 목사"
+          "sermon_prayer": "예배인도 김경진 목사"
         },
         "11:30": {
-          "prayer": "김환익",
+          "prayer": "홍석빈",
           "praise": [
-            "거룩한 밤 - Arr. Joseph M. Martin   시온"
+            "주의 은혜라 - Arr. 김재훈, 손경민 시온"
           ],
-          "sermon_prayer": "김경진 목사"
+          "sermon_prayer": "예배인도 김경진 목사"
         },
         "13:30": {
-          "prayer": "박준범 장로",
+          "prayer": "김영기 장로",
           "praise": [
-            "참좋으신 주님 - 김기영   할렐루야"
+            "바다 저편으로 - Arther T. Crook 할렐루야"
           ],
-          "sermon_prayer": "김경진 목사"
+          "sermon_prayer": "예배인도 김경진 목사"
         },
         "15:30": {
-          "prayer": "백승남 목사",
+          "prayer": "윤성관 5부찬양팀장",
           "praise": [
-            "영광을 주 하나님께 - Arr. Mark Hayes   에벤에셀"
+            "주의 은혜라 - 지혜정 에벤에셀"
           ],
-          "sermon_prayer": "김경진 목사"
+          "sermon_prayer": "예배인도 김경진 목사"
         }
       }
     }
   ],
-  "nextWeekPrayer": "이한웅 장로 · 박형진 목사 · 홍석빈 · 김영기 장로 · 윤성관 5부찬양 팀장"
+  "nextWeekPrayer": "이경혜 · 구교문 장로 · 권정혁 목사 · 조경수 장로 · 오기쁨 제1여전도회 회장"
 }
